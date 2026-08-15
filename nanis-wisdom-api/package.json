@@ -1,0 +1,16 @@
+{
+  "name": "nanis-wisdom-api",
+  "version": "1.0.0",
+  "description": "A quirky backend API that dispenses grandma-style wisdom for life's problems. Built for DecodeLabs Full Stack Development - Project 2 (Backend API Development).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["express", "api", "rest", "decodelabs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
